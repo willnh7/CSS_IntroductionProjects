@@ -1,2 +1,2 @@
-# CSS_IntroductionProjects
-This is a repo of projects I have done in introductory CS courses.
+# CSS_142_FinalProject
+This is a repo of my final project I did for my intro CSS142 class.
